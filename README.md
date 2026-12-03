@@ -10,8 +10,8 @@ Software Engineering student at McMaster University.
 - SWE Intern @ Staccato AI
 
 **Interested in**
-- Distributed systems at scale
-- Backend systems and infra
-- AI/ML
+- Database architecture
+- Network programming
+- Writing
 
 [Website](https://www.ianyeh.ca) | [LinkedIn](https://www.linkedin.com/in/-ianyeh)

@@ -12,6 +12,5 @@ Software Engineering student at McMaster University.
 **Interested in**
 - Database architecture
 - Network programming
-- Writing
 
 [Website](https://www.ianyeh.ca) | [LinkedIn](https://www.linkedin.com/in/-ianyeh)
